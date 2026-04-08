@@ -1,1 +1,1 @@
-# University-Dashboard
+The University Academic Dashboard is an interactive data visualization project built using IBM Cognos Analytics. It provides insights into student performance, attendance, placements, and overall academic trends to support data-driven decision-making by faculty and administrators.
